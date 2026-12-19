@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wjsgyqja1-commits.github.io/daeryuk-liquor/sitemap.xml
+Sitemap: https://wjsgyqja1-commits.github.io/GOOD-MORNING-/sitemap.xml
